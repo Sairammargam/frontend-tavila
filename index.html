@@ -1,0 +1,1361 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travila - Your Gateway to Extraordinary Travel Experiences</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="dist/output.css" />
+    
+    
+    <link rel="stylesheet" href="src/css/components.css" />
+    <link rel="stylesheet" href="src/css/utilities.css" />
+  </head>
+
+  <body class="font-sans text-gray-800 bg-white">
+   <!-- info banner -->
+<div class="bg-[#FFF0EC] border-b border-gray-200">
+  <div class="max-w-7xl mx-auto px-4 py-2">
+    <div class="flex flex-col lg:flex-row justify-between items-center text-sm text-gray-800 gap-2">
+      
+   
+      <div class="flex items-center gap-4">
+        <div class="flex items-center gap-1">
+          <span class="text-black text-base">📞</span>
+          <span>+1 222-555-33-99</span>
+        </div>
+        <div class="flex items-center gap-1">
+          <span class="text-black text-base">✉️</span>
+          <span>support@travila.com</span>
+        </div>
+      </div>
+
+      
+      <div class="flex items-center gap-2 text-xs md:text-sm">
+        <span class="text-black">⚡</span>
+        <span class="text-gray-700 hidden md:inline">
+          Unlock the Magic of Travel with Travila - Your Gateway to Extraordinary Experiences
+        </span>
+        <button class="text-[#F09814] font-semibold hover:underline flex items-center gap-1">
+          Get This Now <span>→</span>
+        </button>
+      </div>
+
+    
+      <div class="flex items-center gap-4">
+        <div class="flex items-center gap-1 cursor-pointer">
+          <span>🌐</span>
+          <span class="text-sm font-medium">EN</span>
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+          </svg>
+        </div>
+        <div class="flex items-center gap-1 cursor-pointer">
+          <span class="text-sm font-medium">USD</span>
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+          </svg>
+        </div>
+        <button class="text-gray-800 text-lg hover:text-yellow-500">☀️</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!--  Navbar -->
+<header class="bg-white shadow-sm sticky top-0 w-full z-50">
+  <nav class="max-w-7xl mx-auto px-4 py-4">
+    <div class="flex justify-between items-center">
+      
+    
+      <div class="flex items-center gap-2">
+        <div class="w-10 h-10 bg-yellow-400 rounded-full flex items-center justify-center">
+          <img src="src/assets/images/logo.png" alt="Travila Logo" class="w-6 h-6 object-contain" />
+        </div>
+        <span class="font-bold text-2xl text-gray-900">Travila</span>
+      </div>
+
+   
+      <ul class="hidden lg:flex gap-6 text-gray-800 font-medium">
+        <li><a href="#" class="hover:text-yellow-500 transition">Home ⌄</a></li>
+        <li><a href="#" class="hover:text-yellow-500 transition">Tours ⌄</a></li>
+        <li><a href="#" class="hover:text-yellow-500 transition">Destinations ⌄</a></li>
+        <li><a href="#" class="hover:text-yellow-500 transition">Activities ⌄</a></li>
+        <li><a href="#" class="hover:text-yellow-500 transition">Hotel ⌄</a></li>
+        <li><a href="#" class="hover:text-yellow-500 transition">Rental ⌄</a></li>
+        <li><a href="#" class="hover:text-yellow-500 transition">Tickets ⌄</a></li>
+        <li><a href="#" class="hover:text-yellow-500 transition">Pages ⌄</a></li>
+        <li><a href="#" class="hover:text-yellow-500 transition">Blog ⌄</a></li>
+        <li><a href="#" class="hover:text-yellow-500 transition">Contact</a></li>
+      </ul>
+
+      
+      <div class="hidden lg:flex items-center gap-3">
+        <button class="bg-black text-white px-4 py-2 rounded-full text-sm font-semibold hover:bg-gray-800 transition">
+          Become Local Expert
+        </button>
+        <button class="bg-yellow-400 p-2 rounded-lg hover:bg-yellow-500 transition">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M3 3h8v8H3V3zm10 0h8v8h-8V3zM3 13h8v8H3v-8zm10 0h8v8h-8v-8z"/>
+          </svg>
+        </button>
+      </div>
+
+     
+      <button class="lg:hidden bg-yellow-400 p-2 rounded-lg hover:bg-yellow-500 transition">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+  </nav>
+</header>
+
+
+    <!-- Hero Section -->
+    <section class="bg-travel-blue pt- pb-16 relative overflow-hidden">
+      
+      <div class="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-t from-yellow-200/30 to-transparent"></div>
+      <div class="absolute top-20 right-10 w-20 h-20 opacity-20">
+        <div class="w-full h-full border-2 border-blue-400 rounded-full"></div>
+      </div>
+      <div class="absolute bottom-32 left-20 w-16 h-16 opacity-20">
+        <div class="w-full h-full bg-red-400 rounded-full"></div>
+      </div>
+      
+      <div class="max-w-7xl mx-auto px-4 relative z-10">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <h1 class="text-5xl md:text-6xl font-extrabold mb-6 leading-tight text-black">
+              Begin Your <span class="text-yellow-500">Fantastic Travel Experience</span> Here
+            </h1>
+            <p class="text-gray-600 text-lg mb-8 leading-relaxed">
+              Discover handcrafted travel experiences that blend adventure and luxury, creating memories that last a lifetime
+            </p>
+            <div class="flex flex-wrap gap-4 mb-8">
+              <button class="bg-[#FEFA17] text-black px-8 py-4 rounded-full font-bold text-lg hover:bg-yellow-500 transition">
+                Discover Now
+              </button>
+              <button class="flex items-center gap-2  text-black  px-8 py-4  font-medium hover:bg-gray-800 transition">
+                <span class="w-12 h-12 bg-black text-white rounded-full flex items-center justify-center">▶︎</span>
+                How It Work?
+              </button>
+            </div>
+          </div>
+          <div class="relative">
+            <img src="src/assets/images/hero-illustration.png" alt="Travel Hero Illustration" class="w-full h-auto rounded-lg" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Search/Booking Widget -->
+    <section class="max-w-7xl mx-auto px-4 -mt-12 relative z-10">
+      <div class="bg-white rounded-2xl shadow-2xl p-6">
+        <!-- Tabs -->
+        <div class="flex flex-wrap items-center justify-between border-b border-gray-100 pb-5 mb-6">
+          <div class="flex flex-wrap gap-3">
+            <button class="bg-black text-white px-6 py-3 rounded-full font-medium">Tours</button>
+            <button class="text-gray-600 px-6 py-3 hover:text-black font-medium">Hotels</button>
+            <button class="text-gray-600 px-6 py-3 hover:text-black font-medium">Tickets</button>
+            <button class="text-gray-600 px-6 py-3 hover:text-black font-medium">Rental</button>
+            <button class="text-gray-600 px-6 py-3 hover:text-black font-medium">Activities</button>
+          </div>
+          <span class="text-gray-500 text-sm cursor-pointer hover:text-gray-700 flex items-center gap-1">
+            👤 Need some help?
+          </span>
+        </div>
+    
+        <!-- Search Bar -->
+        <div class="flex flex-col md:flex-row items-center bg-white border border-gray-200 rounded-2xl shadow-sm overflow-hidden divide-y md:divide-y-0 md:divide-x divide-gray-200">
+          <!-- Location -->
+          <div class="flex items-center gap-3 flex-1 px-6 py-5">
+            <span class="text-gray-400 text-xl">📍</span>
+            <div class="flex flex-col">
+              <span class="text-sm font-medium text-gray-500">Location</span>
+              <div class="flex items-center gap-1">
+                <span class="font-semibold text-gray-800 text-base">New York, USA</span>
+                <span class="text-gray-400 text-xs">⌄</span>
+              </div>
+            </div>
+          </div>
+    
+          <!-- Check In -->
+          <div class="flex items-center gap-3 flex-1 px-6 py-5">
+            <span class="text-gray-400 text-xl">📅</span>
+            <div class="flex flex-col">
+              <span class="text-sm font-medium text-gray-500">Check In</span>
+              <div class="flex items-center gap-1">
+                <span class="font-semibold text-gray-800 text-base">02 January 2024</span>
+                <span class="text-gray-400 text-xs">⌄</span>
+              </div>
+            </div>
+          </div>
+    
+          <!-- Check Out -->
+          <div class="flex items-center gap-3 flex-1 px-6 py-5">
+            <span class="text-gray-400 text-xl">📅</span>
+            <div class="flex flex-col">
+              <span class="text-sm font-medium text-gray-500">Check Out</span>
+              <div class="flex items-center gap-1">
+                <span class="font-semibold text-gray-800 text-base">02 January 2024</span>
+                <span class="text-gray-400 text-xs">⌄</span>
+              </div>
+            </div>
+          </div>
+    
+          <!-- Guest -->
+          <div class="flex items-center gap-3 flex-1 px-6 py-5">
+            <span class="text-gray-400 text-xl">👤</span>
+            <div class="flex flex-col">
+              <span class="text-sm font-medium text-gray-500">Guest</span>
+              <div class="flex items-center gap-1">
+                <span class="font-semibold text-gray-800 text-base">2 adults, 2 children</span>
+                <span class="text-gray-400 text-xs">⌄</span>
+              </div>
+            </div>
+          </div>
+    
+    
+          <div class="flex justify-center px-6 py-5">
+            <button class="bg-black text-white px-10 py-4 rounded-full font-semibold hover:bg-gray-800 transition flex items-center gap-2">
+              <span class="text-lg">🔍</span>
+              <span>Search</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    
+
+    <!-- Social and Partners -->
+    <section class="max-w-7xl mx-auto px-4 py-12">
+    
+      <div class="grid grid-cols-1 md:grid-cols-3 items-center gap-6 md:gap-8">
+    
+     
+        <div class="flex items-center md:justify-start justify-center">
+          <div class="flex items-center bg-white border border-gray-200 rounded-2xl px-4 py-3 shadow-sm min-w-[320px]">
+            <div class="flex -space-x-3 items-center mr-4">
+              <img src="src/assets/images/user1.png" alt="User" class="w-10 h-10 rounded-full border-2 border-white object-cover" />
+              <img src="src/assets/images/user2.png" alt="User" class="w-10 h-10 rounded-full border-2 border-white object-cover" />
+              <img src="src/assets/images/user3.png" alt="User" class="w-10 h-10 rounded-full border-2 border-white object-cover" />
+              <div class="w-8 h-8 rounded-full bg-yellow-400 border-2 border-white flex items-center justify-center text-black font-bold text-lg">+</div>
+            </div>
+    
+            <p class="text-gray-800 text-sm md:text-base leading-tight">
+              <span class="font-medium">1684</span> people used
+              <span class="font-semibold"> Travila</span> in the last
+              <span class="font-semibold"> 24 hours</span>
+            </p>
+          </div>
+        </div>
+    
+        
+        <div class="flex items-center justify-center md:justify-start">
+          <div class="text-center md:text-left">
+            <h3 class="text-2xl md:text-[28px] font-semibold text-gray-900 leading-snug mb-2">Partner with</h3>
+            <p class="text-gray-600 text-sm md:text-base max-w-md">
+              We are a trusted partner of airlines, payment gateways, and travel services around the world.
+            </p>
+          </div>
+        </div>
+    
+   
+        <div class="flex items-center justify-center md:justify-end">
+          <div class="flex items-center gap-4">
+           
+            <div class="border border-gray-200 rounded-xl px-5 py-3 bg-white flex items-center justify-center min-h-[48px]">
+              <img src="src/assets/images/paypal.png" alt="PayPal" class="h-5 object-contain" />
+            </div>
+            <div class="border border-gray-200 rounded-xl px-5 py-3 bg-white flex items-center justify-center min-h-[48px]">
+              <img src="src/assets/images/stripe.png" alt="Stripe" class="h-5 object-contain" />
+            </div>
+            <div class="border border-gray-200 rounded-xl px-5 py-3 bg-white flex items-center justify-center min-h-[48px]">
+              <img src="src/assets/images/mastercard.png" alt="Mastercard" class="h-5 object-contain" />
+            </div>
+            <div class="border border-gray-200 rounded-xl px-5 py-3 bg-white flex items-center justify-center min-h-[48px]">
+              <img src="src/assets/images/skrill.png" alt="Skrill" class="h-5 object-contain" />
+            </div>
+          </div>
+        </div>
+    
+      </div>
+    </section>
+    
+    
+    <!-- Featured Experiences/Tours -->
+    <section class="max-w-7xl mx-auto px-4 py-16">
+    
+      <div class="flex justify-between items-center mb-10">
+        <div>
+          <h2 class="text-4xl font-bold text-gray-900 mb-2">Featured Experiences</h2>
+          <p class="text-gray-600">Discover handcrafted travel experiences</p>
+        </div>
+        <div class="flex gap-3">
+          <button class="w-10 h-10 rounded-full bg-gray-100 hover:bg-gray-200 flex items-center justify-center text-gray-700">←</button>
+          <button class="w-10 h-10 rounded-full bg-gray-100 hover:bg-gray-200 flex items-center justify-center text-gray-700">→</button>
+        </div>
+      </div>
+    
+      <!-- Card Grid -->
+      <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
+        
+        <!-- CARD 1 -->
+        <div class="bg-white rounded-3xl border border-gray-100 shadow-md hover:shadow-xl transition duration-300 overflow-hidden">
+          <div class="relative">
+        
+            <img src="src/assets/images/tour1.png" alt="Singapore Skylines" class="w-full h-56 object-cover rounded-t-3xl">
+    
+            
+            <span class="absolute top-3 left-3 bg-white text-yellow-500 text-xs font-semibold px-3 py-1 rounded-full border border-yellow-200 shadow-sm">Top Rated</span>
+    
+            <button class="absolute top-3 right-3 bg-white rounded-full w-8 h-8 flex items-center justify-center shadow-sm hover:bg-gray-100 transition">
+              <svg class="w-4 h-4 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+              </svg>
+            </button>
+    
+            
+            <div class="absolute bottom-3 right-3 bg-white/95 backdrop-blur-sm border border-gray-200 rounded-full px-2.5 py-1 flex items-center shadow-md text-xs text-gray-700">
+              <span class="text-yellow-400 mr-1 text-sm">★</span>
+              <span class="font-medium text-gray-800">4.96</span>
+              <span class="text-gray-500 ml-1">(672 reviews)</span>
+            </div>
+          </div>
+    
+          
+          <div class="px-5 pt-5 pb-6">
+            <h3 class="font-semibold text-lg text-gray-900 leading-snug mb-2">Singapore Skylines: Urban Exploration</h3>
+            <div class="flex items-center gap-4 text-sm text-gray-500 mb-4">
+              <span>🕐 2 days 3 nights</span>
+              <span>👤 4–6 guest</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <p class="text-gray-900 font-semibold">$48.25 <span class="text-gray-500 text-sm font-normal">/ person</span></p>
+              <button class="bg-[#F2F4F6] text-black border border-gray-300 text-sm font-medium px-4 py-2 rounded-full hover:bg-black hover:text-white transition">Book Now</button>
+            </div>
+          </div>
+        </div>
+    
+        <!-- CARD 2 -->
+        <div class="bg-white rounded-3xl border border-gray-100 shadow-md hover:shadow-xl transition duration-300 overflow-hidden">
+          <div class="relative">
+            <img src="src/assets/images/tour2.png" alt="Icelandic Legends" class="w-full h-56 object-cover rounded-t-3xl">
+            <span class="absolute top-3 left-3 bg-white text-green-500 text-xs font-semibold px-3 py-1 rounded-full border border-green-200 shadow-sm">Best Sale</span>
+            <button class="absolute top-3 right-3 bg-white rounded-full w-8 h-8 flex items-center justify-center shadow-sm hover:bg-gray-100 transition">
+              <svg class="w-4 h-4 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+              </svg>
+            </button>
+            <div class="absolute bottom-3 right-3 bg-white/95 backdrop-blur-sm border border-gray-200 rounded-full px-2.5 py-1 flex items-center shadow-md text-xs text-gray-700">
+              <span class="text-yellow-400 mr-1 text-sm">★</span>
+              <span class="font-medium text-gray-800">4.96</span>
+              <span class="text-gray-500 ml-1">(672 reviews)</span>
+            </div>
+          </div>
+          <div class="px-5 pt-5 pb-6">
+            <h3 class="font-semibold text-lg text-gray-900 leading-snug mb-2">Icelandic Legends: Mystical Trails Journey</h3>
+            <div class="flex items-center gap-4 text-sm text-gray-500 mb-4">
+              <span>🕐 3 days 3 nights</span>
+              <span>👤 4–6 guest</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <p class="text-gray-900 font-semibold">$17.32 <span class="text-gray-500 text-sm font-normal">/ person</span></p>
+              <button class="bg-[#F2F4F6] text-black border border-gray-300 text-sm font-medium px-4 py-2 rounded-full hover:bg-black hover:text-white transition">Book Now</button>
+            </div>
+          </div>
+        </div>
+    
+        <!-- CARD 3 -->
+        <div class="bg-white rounded-3xl border border-gray-100 shadow-md hover:shadow-xl transition duration-300 overflow-hidden">
+          <div class="relative">
+            <img src="src/assets/images/tour3.png" alt="Napa Valley" class="w-full h-56 object-cover rounded-t-3xl">
+            <span class="absolute top-3 left-3 bg-white text-red-500 text-xs font-semibold px-3 py-1 rounded-full border border-red-200 shadow-sm">25% Off</span>
+            <button class="absolute top-3 right-3 bg-white rounded-full w-8 h-8 flex items-center justify-center shadow-sm hover:bg-gray-100 transition">
+              <svg class="w-4 h-4 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+              </svg>
+            </button>
+            <div class="absolute bottom-3 right-3 bg-white/95 backdrop-blur-sm border border-gray-200 rounded-full px-2.5 py-1 flex items-center shadow-md text-xs text-gray-700">
+              <span class="text-yellow-400 mr-1 text-sm">★</span>
+              <span class="font-medium text-gray-800">4.96</span>
+              <span class="text-gray-500 ml-1">(672 reviews)</span>
+            </div>
+          </div>
+          <div class="px-5 pt-5 pb-6">
+            <h3 class="font-semibold text-lg text-gray-900 leading-snug mb-2">Napa Valley Delights: Wine Country Retreat</h3>
+            <div class="flex items-center gap-4 text-sm text-gray-500 mb-4">
+              <span>🕐 7 days 6 nights</span>
+              <span>👤 4–6 guest</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <p class="text-gray-900 font-semibold">$15.63 <span class="text-gray-500 text-sm font-normal">/ person</span></p>
+              <button class="bg-[#F2F4F6] text-black border border-gray-300 text-sm font-medium px-4 py-2 rounded-full hover:bg-black hover:text-white transition">Book Now</button>
+            </div>
+          </div>
+        </div>
+    
+        <!-- CARD 4 -->
+        <div class="bg-white rounded-3xl border border-gray-100 shadow-md hover:shadow-xl transition duration-300 overflow-hidden">
+          <div class="relative">
+            <img src="src/assets/images/tour4.png" alt="Napa Valley Tent" class="w-full h-56 object-cover rounded-t-3xl">
+            <span class="absolute top-3 left-3 bg-white text-yellow-500 text-xs font-semibold px-3 py-1 rounded-full border border-yellow-200 shadow-sm">Top Rated</span>
+            <button class="absolute top-3 right-3 bg-white rounded-full w-8 h-8 flex items-center justify-center shadow-sm hover:bg-gray-100 transition">
+              <svg class="w-4 h-4 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+              </svg>
+            </button>
+            <div class="absolute bottom-3 right-3 bg-white/95 backdrop-blur-sm border border-gray-200 rounded-full px-2.5 py-1 flex items-center shadow-md text-xs text-gray-700">
+              <span class="text-yellow-400 mr-1 text-sm">★</span>
+              <span class="font-medium text-gray-800">4.96</span>
+              <span class="text-gray-500 ml-1">(672 reviews)</span>
+            </div>
+          </div>
+          <div class="px-5 pt-5 pb-6">
+            <h3 class="font-semibold text-lg text-gray-900 leading-snug mb-2">Napa Valley Delights: Country Retreat</h3>
+            <div class="flex items-center gap-4 text-sm text-gray-500 mb-4">
+              <span>🕐 2 days 3 nights</span>
+              <span>👤 4–6 guest</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <p class="text-gray-900 font-semibold">$48.25 <span class="text-gray-500 text-sm font-normal">/ person</span></p>
+              <button class="bg-[#F2F4F6] text-black border border-gray-300 text-sm font-medium px-4 py-2 rounded-full hover:bg-black hover:text-white transition">Book Now</button>
+            </div>
+          </div>
+        </div>
+    
+      </div>
+    </section>
+    
+  
+    <!-- Travel By Activities -->
+    <section class="bg-gray-50 py-16">
+      <div class="max-w-7xl mx-auto px-4">
+      
+        <div class="text-center mb-12">
+          <h2 class="text-4xl font-bold text-gray-900 mb-2">Travel By Activities</h2>
+          <p class="text-gray-600">Navigate the Globe with Confidence</p>
+        </div>
+    
+        <!-- Activities Icons Row -->
+        <div class="flex flex-wrap justify-center gap-8 mb-16">
+        
+          <div class="text-center">
+            <div class="w-20 h-20 rounded-full bg-white shadow-md flex items-center justify-center overflow-hidden mx-auto mb-3">
+              <img src="src/assets/images/ruins.png" alt="Explore Ruins" class="w-full h-full object-cover" />
+            </div>
+            <p class="text-sm font-medium text-gray-800">Explore Ruins</p>
+          </div>
+          <div class="text-center">
+            <div class="w-20 h-20 rounded-full bg-white shadow-md flex items-center justify-center overflow-hidden mx-auto mb-3">
+              <img src="src/assets/images/snorkel.png" alt="Beach Snorkel" class="w-full h-full object-cover" />
+            </div>
+            <p class="text-sm font-medium text-gray-800">Beach Snorkel</p>
+          </div>
+          <div class="text-center">
+            <div class="w-20 h-20 rounded-full bg-white shadow-md flex items-center justify-center overflow-hidden mx-auto mb-3">
+              <img src="src/assets/images/cycling.png" alt="City Cycling" class="w-full h-full object-cover" />
+            </div>
+            <p class="text-sm font-medium text-gray-800">City Cycling</p>
+          </div>
+          <div class="text-center">
+            <div class="w-20 h-20 rounded-full bg-white shadow-md flex items-center justify-center overflow-hidden mx-auto mb-3">
+              <img src="src/assets/images/trek.png" alt="Mountain Trek" class="w-full h-full object-cover" />
+            </div>
+            <p class="text-sm font-medium text-gray-800">Mountain Trek</p>
+          </div>
+          <div class="text-center">
+            <div class="w-20 h-20 rounded-full bg-white shadow-md flex items-center justify-center overflow-hidden mx-auto mb-3">
+              <img src="src/assets/images/food.png" alt="Food Tour" class="w-full h-full object-cover" />
+            </div>
+            <p class="text-sm font-medium text-gray-800">Food Tour</p>
+          </div>
+          <div class="text-center">
+            <div class="w-20 h-20 rounded-full bg-white shadow-md flex items-center justify-center overflow-hidden mx-auto mb-3">
+              <img src="src/assets/images/cruise.png" alt="River Cruise" class="w-full h-full object-cover" />
+            </div>
+            <p class="text-sm font-medium text-gray-800">River Cruise</p>
+          </div>
+          <div class="text-center">
+            <div class="w-20 h-20 rounded-full bg-white shadow-md flex items-center justify-center overflow-hidden mx-auto mb-3">
+              <img src="src/assets/images/spa.png" alt="Spa Retreat" class="w-full h-full object-cover" />
+            </div>
+            <p class="text-sm font-medium text-gray-800">Spa Retreat</p>
+          </div>
+          <div class="text-center">
+            <div class="w-20 h-20 rounded-full bg-white shadow-md flex items-center justify-center overflow-hidden mx-auto mb-3">
+              <img src="src/assets/images/roadtrip.png" alt="Road Trip" class="w-full h-full object-cover" />
+            </div>
+            <p class="text-sm font-medium text-gray-800">Road Trip</p>
+          </div>
+        </div>
+    
+        <!-- Activity Cards -->
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Card 1 -->
+          <div class="bg-white rounded-2xl shadow-md hover:shadow-lg transition overflow-hidden">
+            <div class="relative h-56">
+              <img src="src/assets/images/adv.png" alt="Adventure Activities" class="w-full h-full object-cover" />
+              <div class="absolute bottom-3 right-3 bg-white/95 border border-gray-200 rounded-full px-3 py-1 text-xs font-medium text-gray-700 shadow-sm flex items-center gap-1">
+                <span class="text-gray-600">🏷</span>
+                <span>365 Tours</span>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="font-bold text-lg text-gray-900 mb-4">Adventure Activities</h3>
+              <div class="grid grid-cols-2 gap-2 text-sm text-gray-600">
+                <p>Mountain Hiking</p>
+                <p>Tropical Zip-lining</p>
+                <p>Rock Climbing</p>
+                <p>Coastal Paragliding</p>
+                <p>Rafting Excursion</p>
+              </div>
+            </div>
+          </div>
+    
+          <!-- Card 2 -->
+          <div class="bg-white rounded-2xl shadow-md hover:shadow-lg transition overflow-hidden">
+            <div class="relative h-56">
+              <img src="src/assets/images/cultural.png" alt="Cultural Exploration" class="w-full h-full object-cover" />
+              <div class="absolute bottom-3 right-3 bg-white/95 border border-gray-200 rounded-full px-3 py-1 text-xs font-medium text-gray-700 shadow-sm flex items-center gap-1">
+                <span class="text-gray-600">🏷</span>
+                <span>365 Tours</span>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="font-bold text-lg text-gray-900 mb-4">Cultural Exploration</h3>
+              <div class="grid grid-cols-2 gap-2 text-sm text-gray-600">
+                <p>Mountain Hiking</p>
+                <p>Tropical Zip-lining</p>
+                <p>Rock Climbing</p>
+                <p>Coastal Paragliding</p>
+                <p>Rafting Excursion</p>
+              </div>
+            </div>
+          </div>
+    
+          <!-- Card 3 -->
+          <div class="bg-white rounded-2xl shadow-md hover:shadow-lg transition overflow-hidden">
+            <div class="relative h-56">
+              <img src="src/assets/images/wildlife.png" alt="Wildlife Experiences" class="w-full h-full object-cover" />
+              <div class="absolute bottom-3 right-3 bg-white/95 border border-gray-200 rounded-full px-3 py-1 text-xs font-medium text-gray-700 shadow-sm flex items-center gap-1">
+                <span class="text-gray-600">🏷</span>
+                <span>365 Tours</span>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="font-bold text-lg text-gray-900 mb-4">Wildlife Experiences</h3>
+              <div class="grid grid-cols-2 gap-2 text-sm text-gray-600">
+                <p>Mountain Hiking</p>
+                <p>Tropical Zip-lining</p>
+                <p>Rock Climbing</p>
+                <p>Coastal Paragliding</p>
+                <p>Rafting Excursion</p>
+              </div>
+            </div>
+          </div>
+    
+          <!-- Card 4 -->
+          <div class="bg-white rounded-2xl shadow-md hover:shadow-lg transition overflow-hidden">
+            <div class="relative h-56">
+              <img src="src/assets/images/relax.png" alt="Relaxation Travel" class="w-full h-full object-cover" />
+              <div class="absolute bottom-3 right-3 bg-white/95 border border-gray-200 rounded-full px-3 py-1 text-xs font-medium text-gray-700 shadow-sm flex items-center gap-1">
+                <span class="text-gray-600">🏷</span>
+                <span>365 Tours</span>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="font-bold text-lg text-gray-900 mb-4">Relaxation Travel</h3>
+              <div class="grid grid-cols-2 gap-2 text-sm text-gray-600">
+                <p>Mountain Hiking</p>
+                <p>Tropical Zip-lining</p>
+                <p>Rock Climbing</p>
+                <p>Coastal Paragliding</p>
+                <p>Rafting Excursion</p>
+              </div>
+            </div>
+          </div>
+    
+          <!-- Card 5 -->
+          <div class="bg-white rounded-2xl shadow-md hover:shadow-lg transition overflow-hidden">
+            <div class="relative h-56">
+              <img src="src/assets/images/wellness.png" alt="Wellness Tours" class="w-full h-full object-cover" />
+              <div class="absolute bottom-3 right-3 bg-white/95 border border-gray-200 rounded-full px-3 py-1 text-xs font-medium text-gray-700 shadow-sm flex items-center gap-1">
+                <span class="text-gray-600">🏷</span>
+                <span>365 Tours</span>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="font-bold text-lg text-gray-900 mb-4">Wellness Tours</h3>
+              <div class="grid grid-cols-2 gap-2 text-sm text-gray-600">
+                <p>Mountain Hiking</p>
+                <p>Tropical Zip-lining</p>
+                <p>Rock Climbing</p>
+                <p>Coastal Paragliding</p>
+                <p>Rafting Excursion</p>
+              </div>
+            </div>
+          </div>
+    
+          <!-- Promotional Card -->
+          <div class="bg-[#E3F3FF] rounded-2xl shadow-md hover:shadow-lg transition p-8 flex flex-col justify-between">
+            <div>
+              <p class="text-sm font-semibold text-gray-800 mb-2">Save your time!</p>
+              <h3 class="font-bold text-2xl text-gray-900 mb-4 leading-snug">Explore, Book, Soar: Your Journey Awaits!</h3>
+              <button class="bg-yellow-400 text-black px-6 py-3 rounded-lg font-semibold hover:bg-yellow-500 flex items-center gap-2">
+                View More <span>→</span>
+              </button>
+            </div>
+            <div class="mt-6">
+              <img src="src/assets/images/suitcase.png" alt="Suitcase" class="w-full h-auto object-contain" />
+            </div>
+          </div>
+        </div>
+    
+        <!-- Load More Button -->
+        <div class="text-center mt-10">
+          <button class="bg-black text-white px-8 py-4 rounded-full font-medium hover:bg-gray-800 flex items-center gap-2 mx-auto shadow-md">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M3 3h8v8H3V3zm10 0h8v8h-8V3zM3 13h8v8H3v-8zm10 0h8v8h-8v-8z" />
+            </svg>
+            Load More Tours
+          </button>
+        </div>
+      </div>
+    </section>
+    
+
+ <!-- Landscape  -->
+<section class="w-full">
+  <img src="src/assets/images/landscape.png" alt="Landscape" class="w-full h-72 object-cover" />
+</section>
+
+<!-- Promo Cards Section -->
+<section class="max-w-7xl mx-auto px-6 py-20">
+  <div class="grid lg:grid-cols-2 gap-6 mb-6">
+    <!-- Card 1 -->
+    <div class="relative rounded-3xl overflow-hidden h-72">
+      <img src="src/assets/images/tent.png" alt="Camping" class="w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-black/40 p-6 flex flex-col justify-between">
+        <div>
+          <p class="text-white text-2xl font-medium italic">Waking up</p>
+          <p class="text-white text-lg">in a far away place</p>
+        </div>
+        <button
+          class="bg-yellow-400 text-black px-4 py-2 rounded-full text-sm font-semibold hover:bg-yellow-500 flex items-center gap-2 w-fit">
+          View More <span>→</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="relative rounded-3xl overflow-hidden h-72">
+      <img src="src/assets/images/hiking.png" alt="Hiking" class="w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-black/30 p-6 flex flex-col justify-between">
+        <div>
+          <p class="text-white text-2xl italic font-light">adventure</p>
+          <p class="text-white text-lg italic">starts today</p>
+        </div>
+        <button
+          class="bg-yellow-400 text-black px-4 py-2 rounded-full text-sm font-semibold hover:bg-yellow-500 flex items-center gap-2 w-fit">
+          View More <span>→</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+ 
+  <div class="grid lg:grid-cols-3 gap-6">
+    <!-- Card 3 -->
+    <div class="relative rounded-3xl overflow-hidden h-80">
+      <img 
+        src="src/assets/images/beach.png" 
+        alt="Beach" 
+        class="w-full h-full object-cover"
+      />
+      
+      <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent flex items-end p-6">
+        <button
+          class="bg-yellow-400 text-black px-5 py-2 rounded-full text-sm font-semibold hover:bg-yellow-500 flex items-center gap-2 w-fit">
+          View More <span>→</span>
+        </button>
+      </div>
+    </div>
+    
+
+    <!-- Card 4 -->
+    <div class="relative rounded-3xl overflow-hidden h-80">
+      <img src="src/assets/images/mountain.png" alt="Mountain" class="w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-black/40 p-6 flex flex-col justify-between">
+        <div>
+          <p class="text-white text-xs mb-1 uppercase">Dream Vacation</p>
+          <p class="text-white text-3xl italic font-bold leading-tight">Start your</p>
+          <p class="text-white text-3xl italic font-bold">Journey Now</p>
+        </div>
+        <button
+          class="bg-yellow-400 text-black px-4 py-2 rounded-full text-sm font-semibold hover:bg-yellow-500 flex items-center gap-2 w-fit">
+          View More <span>→</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="relative rounded-3xl overflow-hidden h-80">
+      <img src="src/assets/images/chill.png" alt="Boat" class="w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-black/45 p-6 flex flex-col justify-between">
+        <div>
+          <p class="text-white text-xs mb-1 uppercase">Sale Off</p>
+          <p class="text-white text-3xl italic font-bold leading-tight">Book and</p>
+          <p class="text-white text-3xl italic font-bold leading-tight">Get best</p>
+          <p class="text-white text-3xl italic font-bold">Deals now</p>
+        </div>
+        <button
+          class="bg-yellow-400 text-black px-4 py-2 rounded-full text-sm font-semibold hover:bg-yellow-500 flex items-center gap-2 w-fit">
+          View More <span>→</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+    
+
+ 
+
+
+    <!-- Flight Offer Deals -->
+    <section class="bg-white py-20">
+      <div class="max-w-7xl mx-auto px-4">
+      
+        <div class="text-center mb-12">
+          <h2 class="text-4xl md:text-5xl font-extrabold text-gray-900 mb-2">
+            Flight Offer Deals
+          </h2>
+          <p class="text-gray-500 text-base">
+            Competitive fares for your route-specific searches.
+          </p>
+        </div>
+    
+        <!-- Flight Grid -->
+        <div class="grid md:grid-cols-2 gap-6 mb-10">
+          
+          <!-- CARD 1 -->
+          <div class="flex bg-white rounded-[1.5rem] border border-gray-200 overflow-hidden hover:shadow-md transition-all duration-300">
+            
+            <div class="relative w-1/2">
+              <img src="src/assets/images/flight1.png" alt="Flight" class="w-full h-full object-cover" />
+              <button class="absolute top-3 left-3 w-8 h-8 bg-white/80 backdrop-blur-sm rounded-full flex items-center justify-center hover:bg-white transition">
+                <svg class="w-4 h-4 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                </svg>
+              </button>
+            </div>
+    
+           
+            <div class="w-1/2 p-6 flex flex-col justify-between">
+              <div>
+               
+                <div class="flex justify-between text-gray-500 text-sm mb-2">
+                  <span>🕐 09 Jun 2024</span>
+                  <span>🕐 16 Jun 2024</span>
+                </div>
+    
+             
+                <div class="flex items-center gap-2 mb-4">
+                  <span class="font-semibold text-gray-900">Denmark</span>
+                  <span class="text-gray-400">⇄</span>
+                  <span class="font-semibold text-gray-900">New York</span>
+                </div>
+    
+                <div class="grid grid-cols-2 divide-x divide-gray-200 mb-4">
+                  <div class="pr-3">
+                    <p class="text-sm text-gray-500 mb-1">Business</p>
+                    <p class="font-semibold text-gray-900">$288.15</p>
+                  </div>
+                  <div class="pl-3">
+                    <p class="text-sm text-gray-500 mb-1">Business</p>
+                    <p class="font-semibold text-gray-900">$288.15</p>
+                  </div>
+                </div>
+              </div>
+    
+            
+              <div class="flex justify-between items-center">
+                <span class="text-sm text-gray-500">18 Seats left</span>
+                <button
+                  class="bg-black text-white text-xs font-medium px-4 py-2 rounded-full hover:bg-gray-800 transition">
+                  Book Now
+                </button>
+              </div>
+            </div>
+          </div>
+    
+          <!-- CARD 2 -->
+          <div class="flex bg-white rounded-[1.5rem] border border-gray-200 overflow-hidden hover:shadow-md transition-all duration-300">
+            <div class="relative w-1/2">
+              <img src="src/assets/images/flight2.png" alt="Flight" class="w-full h-full object-cover" />
+              <button class="absolute top-3 left-3 w-8 h-8 bg-white/80 backdrop-blur-sm rounded-full flex items-center justify-center hover:bg-white transition">
+                <svg class="w-4 h-4 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                </svg>
+              </button>
+            </div>
+            <div class="w-1/2 p-6 flex flex-col justify-between">
+              <div>
+                <div class="flex justify-between text-gray-500 text-sm mb-2">
+                  <span>🕐 09 Jun 2024</span>
+                  <span>🕐 16 Jun 2024</span>
+                </div>
+                <div class="flex items-center gap-2 mb-4">
+                  <span class="font-semibold text-gray-900">Denmark</span>
+                  <span class="text-gray-400">⇄</span>
+                  <span class="font-semibold text-gray-900">New York</span>
+                </div>
+                <div class="grid grid-cols-2 divide-x divide-gray-200 mb-4">
+                  <div class="pr-3">
+                    <p class="text-sm text-gray-500 mb-1">Business</p>
+                    <p class="font-semibold text-gray-900">$288.15</p>
+                  </div>
+                  <div class="pl-3">
+                    <p class="text-sm text-gray-500 mb-1">Business</p>
+                    <p class="font-semibold text-gray-900">$288.15</p>
+                  </div>
+                </div>
+              </div>
+              <div class="flex justify-between items-center">
+                <span class="text-sm text-gray-500">18 Seats left</span>
+                <button class="bg-black text-white text-xs font-medium px-4 py-2 rounded-full hover:bg-gray-800 transition">
+                  Book Now
+                </button>
+              </div>
+            </div>
+          </div>
+    
+          <!-- CARD 3 -->
+          <div class="flex bg-white rounded-[1.5rem] border border-gray-200 overflow-hidden hover:shadow-md transition-all duration-300">
+            <div class="relative w-1/2">
+              <img src="src/assets/images/flight3.png" alt="Flight" class="w-full h-full object-cover" />
+              <button class="absolute top-3 left-3 w-8 h-8 bg-white/80 backdrop-blur-sm rounded-full flex items-center justify-center hover:bg-white transition">
+                <svg class="w-4 h-4 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                </svg>
+              </button>
+            </div>
+            <div class="w-1/2 p-6 flex flex-col justify-between">
+              <div>
+                <div class="flex justify-between text-gray-500 text-sm mb-2">
+                  <span>🕐 09 Jun 2024</span>
+                  <span>🕐 16 Jun 2024</span>
+                </div>
+                <div class="flex items-center gap-2 mb-4">
+                  <span class="font-semibold text-gray-900">Denmark</span>
+                  <span class="text-gray-400">⇄</span>
+                  <span class="font-semibold text-gray-900">New York</span>
+                </div>
+                <div class="grid grid-cols-2 divide-x divide-gray-200 mb-4">
+                  <div class="pr-3">
+                    <p class="text-sm text-gray-500 mb-1">Business</p>
+                    <p class="font-semibold text-gray-900">$288.15</p>
+                  </div>
+                  <div class="pl-3">
+                    <p class="text-sm text-gray-500 mb-1">Business</p>
+                    <p class="font-semibold text-gray-900">$288.15</p>
+                  </div>
+                </div>
+              </div>
+              <div class="flex justify-between items-center">
+                <span class="text-sm text-gray-500">18 Seats left</span>
+                <button class="bg-black text-white text-xs font-medium px-4 py-2 rounded-full hover:bg-gray-800 transition">
+                  Book Now
+                </button>
+              </div>
+            </div>
+          </div>
+    
+          <!-- CARD 4 -->
+          <div class="flex bg-white rounded-[1.5rem] border border-gray-200 overflow-hidden hover:shadow-md transition-all duration-300">
+            <div class="relative w-1/2">
+              <img src="src/assets/images/flight4.png" alt="Flight" class="w-full h-full object-cover" />
+              <button class="absolute top-3 left-3 w-8 h-8 bg-white/80 backdrop-blur-sm rounded-full flex items-center justify-center hover:bg-white transition">
+                <svg class="w-4 h-4 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                </svg>
+              </button>
+            </div>
+            <div class="w-1/2 p-6 flex flex-col justify-between">
+              <div>
+                <div class="flex justify-between text-gray-500 text-sm mb-2">
+                  <span>🕐 09 Jun 2024</span>
+                  <span>🕐 16 Jun 2024</span>
+                </div>
+                <div class="flex items-center gap-2 mb-4">
+                  <span class="font-semibold text-gray-900">Denmark</span>
+                  <span class="text-gray-400">⇄</span>
+                  <span class="font-semibold text-gray-900">New York</span>
+                </div>
+                <div class="grid grid-cols-2 divide-x divide-gray-200 mb-4">
+                  <div class="pr-3">
+                    <p class="text-sm text-gray-500 mb-1">Business</p>
+                    <p class="font-semibold text-gray-900">$288.15</p>
+                  </div>
+                  <div class="pl-3">
+                    <p class="text-sm text-gray-500 mb-1">Business</p>
+                    <p class="font-semibold text-gray-900">$288.15</p>
+                  </div>
+                </div>
+              </div>
+              <div class="flex justify-between items-center">
+                <span class="text-sm text-gray-500">18 Seats left</span>
+                <button class="bg-black text-white text-xs font-medium px-4 py-2 rounded-full hover:bg-gray-800 transition">
+                  Book Now
+                </button>
+              </div>
+            </div>
+          </div>
+    
+        </div>
+    
+      
+        <div class="flex justify-center gap-4">
+          <button class="w-10 h-10 rounded-full bg-gray-100 hover:bg-gray-200 flex items-center justify-center text-lg">
+            ←
+          </button>
+          <button class="w-10 h-10 rounded-full bg-gray-100 hover:bg-gray-200 flex items-center justify-center text-lg">
+            →
+          </button>
+        </div>
+      </div>
+    </section>
+    
+
+
+    <!-- Testimonials Section -->
+    <section class="bg-[#EAF3FF] py-24 relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+          
+     
+          <div>
+            
+            <div class="inline-flex items-center bg-white rounded-full shadow-sm px-4 py-2 mb-8">
+              <div class="flex -space-x-2 mr-3">
+                <img src="src/assets/images/user1.png" alt="User" class="w-8 h-8 rounded-full border-2 border-white" />
+                <img src="src/assets/images/user2.png" alt="User" class="w-8 h-8 rounded-full border-2 border-white" />
+                <img src="src/assets/images/user3.png" alt="User" class="w-8 h-8 rounded-full border-2 border-white" />
+              </div>
+              <span class="text-sm font-semibold text-gray-800">Testimonials</span>
+            </div>
+    
+            
+            <h2 class="text-5xl font-extrabold text-gray-900 mb-6 leading-tight">
+              What our clients are <br /> saying about us?
+            </h2>
+    
+          
+            <p class="text-gray-600 text-lg leading-relaxed max-w-xl">
+              Discover how you can offset your adventure’s carbon emissions and support
+              the sustainable initiatives practiced by our operators worldwide.
+            </p>
+          </div>
+    
+         
+          <div class="flex gap-6">
+            <!-- Testimonial 1 -->
+            <div class="bg-white rounded-[2rem] shadow-md p-8 border border-gray-200 flex-1">
+              <div class="flex items-center justify-between mb-4">
+                <div class="flex items-center gap-4">
+                  <img src="src/assets/images/sara.png" alt="Sara Mohamed" class="w-12 h-12 rounded-full object-cover" />
+                  <div>
+                    <h4 class="font-semibold text-gray-900 text-base">Sara Mohamed</h4>
+                    <p class="text-sm text-gray-500">Jakatar</p>
+                  </div>
+                </div>
+                <div class="flex gap-1 text-yellow-400 text-sm">
+                  <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                </div>
+              </div>
+              <hr class="border-gray-200 mb-4" />
+              <p class="text-gray-600 text-[15px] leading-relaxed">
+                I’ve been using the hotel booking system for several years now, and it’s become my go-to
+                platform for planning my trips. The interface is user-friendly, and I appreciate the detailed
+                information and real-time availability of hotels.
+              </p>
+            </div>
+    
+            <!-- Testimonial 2 -->
+            <div class="bg-white rounded-[2rem] shadow-md p-8 border border-gray-200 flex-1">
+              <div class="flex items-center justify-between mb-4">
+                <div class="flex items-center gap-4">
+                  <img src="src/assets/images/jhon.png" alt="Atend John" class="w-12 h-12 rounded-full object-cover" />
+                  <div>
+                    <h4 class="font-semibold text-gray-900 text-base">Atend John</h4>
+                    <p class="text-sm text-gray-500">California</p>
+                  </div>
+                </div>
+                <div class="flex gap-1 text-yellow-400 text-sm">
+                  <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                </div>
+              </div>
+              <hr class="border-gray-200 mb-4" />
+              <p class="text-gray-600 text-[15px] leading-relaxed">
+                I had a last-minute business trip, and the hotel booking system came to the rescue.
+                I was able to find a high-quality hotel in no time and even got a great deal on the room.
+                The confirmation process was straightforward, and I received the necessary information promptly.
+              </p>
+            </div>
+          </div>
+        </div>
+    
+     
+        <div class="flex justify-center gap-4 mt-12">
+          <button
+            class="w-10 h-10 rounded-full bg-white shadow-md hover:bg-gray-100 flex items-center justify-center transition text-lg text-gray-700">
+            ←
+          </button>
+          <button
+            class="w-10 h-10 rounded-full bg-white shadow-md hover:bg-gray-100 flex items-center justify-center transition text-lg text-gray-700">
+            →
+          </button>
+        </div>
+      </div>
+    </section>
+    
+
+    <!-- Travel Inspiration  -->
+    <section class="w-full bg-white py-20">
+      <div class="max-w-7xl mx-auto px-4">
+        
+        <div class="flex flex-col md:flex-row justify-between items-center mb-12">
+          <div class="text-center md:text-left">
+            <h2 class="text-4xl md:text-5xl font-extrabold text-gray-900 mb-2">
+              Get inspiration for your next trip
+            </h2>
+            <p class="text-gray-600 text-base">
+              Favorite destinations based on customer reviews
+            </p>
+          </div>
+          <button
+            class="mt-6 md:mt-0 bg-black text-white px-6 py-3 rounded-full font-medium flex items-center gap-2 hover:bg-gray-800 transition-all">
+            View More <span>→</span>
+          </button>
+        </div>
+    
+        <!-- Blog Grid -->
+        <div class="grid md:grid-cols-3 gap-8">
+          
+          <!-- Card 1 -->
+          <div class="rounded-3xl shadow-lg bg-white overflow-hidden hover:shadow-xl transition-all">
+            <div class="relative">
+              <img src="src/assets/images/news1.png" alt="Cultural Travel"
+                class="w-full h-72 object-cover rounded-t-3xl" />
+              <span
+                class="absolute top-4 left-4 bg-white text-gray-900 px-4 py-1 rounded-full text-sm font-medium shadow-sm">
+                Cultural
+              </span>
+              <button
+                class="absolute top-4 right-4 w-8 h-8 bg-white/80 backdrop-blur-sm rounded-full flex items-center justify-center hover:bg-white transition">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor"
+                  viewBox="0 0 24 24" class="w-4 h-4 text-gray-700">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                </svg>
+              </button>
+            </div>
+            <div class="p-6">
+              <div class="flex items-center gap-4 text-sm text-gray-500 mb-3">
+                <span>📅 18 Sep 2024</span>
+                <span>⏱ 6 mins</span>
+                <span>💬 38 comments</span>
+              </div>
+              <h3 class="text-lg font-bold text-gray-900 mb-4 leading-snug">
+                Ultimate Travel Planning Guide: 10 Tips for a Seamless Journey
+              </h3>
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                  <img src="src/assets/images/jimmy.png" alt="Jimmy Dave" class="w-8 h-8 rounded-full" />
+                  <span class="text-sm text-gray-700 font-medium">Jimmy Dave</span>
+                </div>
+                <button
+                  class="bg-gray-100 text-gray-800 px-4 py-2 rounded-full text-sm font-medium hover:bg-gray-200 transition">
+                  Keep Reading
+                </button>
+              </div>
+            </div>
+          </div>
+    
+          <!-- Card 2 -->
+          <div class="rounded-3xl shadow-lg bg-white overflow-hidden hover:shadow-xl transition-all">
+            <div class="relative">
+              <img src="src/assets/images/news2.png" alt="Travel Tips"
+                class="w-full h-72 object-cover rounded-t-3xl" />
+              <span
+                class="absolute top-4 left-4 bg-white text-gray-900 px-4 py-1 rounded-full text-sm font-medium shadow-sm">
+                Travel
+              </span>
+              <button
+                class="absolute top-4 right-4 w-8 h-8 bg-white/80 backdrop-blur-sm rounded-full flex items-center justify-center hover:bg-white transition">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor"
+                  viewBox="0 0 24 24" class="w-4 h-4 text-gray-700">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                </svg>
+              </button>
+            </div>
+            <div class="p-6">
+              <div class="flex items-center gap-4 text-sm text-gray-500 mb-3">
+                <span>📅 18 Sep 2024</span>
+                <span>⏱ 6 mins</span>
+                <span>💬 38 comments</span>
+              </div>
+              <h3 class="text-lg font-bold text-gray-900 mb-4 leading-snug">
+                Top 10 Travel Hacks for Budget-Conscious Adventurers
+              </h3>
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                  <img src="src/assets/images/jimmy.png" alt="Jimmy Dave" class="w-8 h-8 rounded-full" />
+                  <span class="text-sm text-gray-700 font-medium">Jimmy Dave</span>
+                </div>
+                <button
+                  class="bg-gray-100 text-gray-800 px-4 py-2 rounded-full text-sm font-medium hover:bg-gray-200 transition">
+                  Keep Reading
+                </button>
+              </div>
+            </div>
+          </div>
+    
+          <!-- Card 3 -->
+          <div class="rounded-3xl shadow-lg bg-white overflow-hidden hover:shadow-xl transition-all">
+            <div class="relative">
+              <img src="src/assets/images/news3.png" alt="Discovery"
+                class="w-full h-72 object-cover rounded-t-3xl" />
+              <span
+                class="absolute top-4 left-4 bg-white text-gray-900 px-4 py-1 rounded-full text-sm font-medium shadow-sm">
+                Discovery
+              </span>
+              <button
+                class="absolute top-4 right-4 w-8 h-8 bg-white/80 backdrop-blur-sm rounded-full flex items-center justify-center hover:bg-white transition">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor"
+                  viewBox="0 0 24 24" class="w-4 h-4 text-gray-700">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                </svg>
+              </button>
+            </div>
+            <div class="p-6">
+              <div class="flex items-center gap-4 text-sm text-gray-500 mb-3">
+                <span>📅 18 Sep 2024</span>
+                <span>⏱ 6 mins</span>
+                <span>💬 38 comments</span>
+              </div>
+              <h3 class="text-lg font-bold text-gray-900 mb-4 leading-snug">
+                Discovering Hidden Gems: 10 Off-the-Beaten-Path Travel Tips
+              </h3>
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                  <img src="src/assets/images/jimmy.png" alt="Jimmy Dave" class="w-8 h-8 rounded-full" />
+                  <span class="text-sm text-gray-700 font-medium">Jimmy Dave</span>
+                </div>
+                <button
+                  class="bg-gray-100 text-gray-800 px-4 py-2 rounded-full text-sm font-medium hover:bg-gray-200 transition">
+                  Keep Reading
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+     <!-- PAYMENT PARTNERS -->
+    <section class="w-full bg-white py-10">
+  <div class="max-w-6xl mx-auto flex flex-wrap justify-center items-center gap-10">
+    <img src="src/assets/images/paypal.png" alt="PayPal" class="h-7 object-contain" />
+    <img src="src/assets/images/stripe.png" alt="Stripe" class="h-7 object-contain" />
+    <img src="src/assets/images/payoneer.png" alt="Payoneer" class="h-7 object-contain" />
+    <img src="src/assets/images/visa.png" alt="VISA" class="h-7 object-contain" />
+    <img src="src/assets/images/cashapp.png" alt="Cash App" class="h-7 object-contain" />
+    <img src="src/assets/images/bitcoin.png" alt="Bitcoin" class="h-7 object-contain" />
+    <img src="src/assets/images/discover.png" alt="Discover" class="h-7  object-contain" />
+  </div>
+     </section>
+
+    <!-- NEWSLETTER SECTION -->
+    <section class="w-full flex justify-center py-16 px-4 bg-white">
+      <div class="max-w-6xl w-full grid lg:grid-cols-2 bg-[#EAF3FF] rounded-3xl overflow-hidden">
+   
+    <div class="p-10 md:p-14 flex flex-col justify-center">
+      <button class="bg-yellow-400 text-black px-6 py-2 rounded-full text-sm font-semibold w-max mb-6 shadow-sm">
+        Join our newsletter
+      </button>
+      
+      <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 leading-snug mb-6">
+        Subscribe to see secret deals <br />prices drop the moment you sign up!
+      </h2>
+
+      
+      <div class="flex w-full bg-white rounded-full overflow-hidden shadow-sm border border-gray-200 mb-4">
+        <input type="email"
+          placeholder="Your Email"
+          class="flex-1 px-5 py-3 text-sm text-gray-700 outline-none placeholder-gray-500" />
+        <button
+          class="bg-black text-white px-8 text-sm font-semibold hover:bg-gray-800 transition-all">
+          Subscribe 
+        </button>
+      </div>
+
+      <p class="text-sm text-gray-500">
+        No ads. No trails. No commitments.
+      </p>
+    </div>
+
+    
+    <div class="h-full w-full">
+      <img src="src/assets/images/newsletter.png" alt="Resort Pool"
+        class="w-full h-full object-cover rounded-r-3xl" />
+    </div>
+  </div>
+</section>
+
+
+    <!-- Image Gallery -->
+    <section class="w-full">
+  <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6">
+    <img src="src/assets/images/g1.png" alt="Gallery 1" class="w-full h-64 object-cover" />
+    <img src="src/assets/images/g2.png" alt="Gallery 2" class="w-full h-64 object-cover" />
+    <img src="src/assets/images/g3.png" alt="Gallery 3" class="w-full h-64 object-cover" />
+    <img src="src/assets/images/g4.png" alt="Gallery 4" class="w-full h-64 object-cover" />
+    <img src="src/assets/images/g5.png" alt="Gallery 5" class="w-full h-64 object-cover" />
+    <img src="src/assets/images/g6.png" alt="Gallery 6" class="w-full h-64 object-cover" />
+  </div>
+     </section>
+
+<!-- Footer  -->
+    <footer class="bg-white text-gray-800 w-full">
+ 
+  <div class="px-8 lg:px-20 xl:px-28 pt-12 pb-6">
+    <div class="grid grid-cols-1 md:grid-cols-6 gap-10 items-start">
+      
+      <!-- Brand Section -->
+      <div class="md:col-span-2">
+        <div class="flex items-center gap-2 mb-4">
+          <div class="w-10 h-10 rounded-full bg-yellow-400 flex items-center justify-center">
+            <span class="text-black text-xl"><img src="src/assets/images/logo.png" alt="Travila Logo" class="w-6 h-6" /></span>
+          </div>
+          <h3 class="text-2xl font-bold text-gray-900">Travila</h3>
+        </div>
+        <p class="text-gray-600 text-sm leading-relaxed mb-4">
+          Dive into local recommendations for a truly authentic experience.
+        </p>
+        <div class="flex items-center gap-2 text-sm text-gray-700 mb-1">
+          <span>📞</span>
+          <span>Need help? Call us</span>
+        </div>
+        <p class="text-yellow-500 font-bold text-lg tracking-wide">1-800-222-8888</p>
+      </div>
+
+      <!-- Company -->
+      <div>
+        <h4 class="font-semibold text-gray-900 mb-4">Company</h4>
+        <ul class="space-y-2 text-sm text-gray-600">
+          <li><a href="#" class="hover:text-black">About Us</a></li>
+          <li><a href="#" class="hover:text-black">Community Blog</a></li>
+          <li><a href="#" class="hover:text-black">Jobs & Careers</a></li>
+          <li><a href="#" class="hover:text-black">Contact Us</a></li>
+          <li><a href="#" class="hover:text-black">Our Awards</a></li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div>
+        <h4 class="font-semibold text-gray-900 mb-4">Services</h4>
+        <ul class="space-y-2 text-sm text-gray-600">
+          <li><a href="#" class="hover:text-black">Tour Guide</a></li>
+          <li><a href="#" class="hover:text-black">Tour Booking</a></li>
+          <li><a href="#" class="hover:text-black">Hotel Booking</a></li>
+          <li><a href="#" class="hover:text-black">Ticket Booking</a></li>
+          <li><a href="#" class="hover:text-black">Rental Services</a></li>
+        </ul>
+      </div>
+
+      <!-- Legal -->
+      <div>
+        <h4 class="font-semibold text-gray-900 mb-4">Legal</h4>
+        <ul class="space-y-2 text-sm text-gray-600">
+          <li><a href="#" class="hover:text-black">Terms of Service</a></li>
+          <li><a href="#" class="hover:text-black">Privacy Policy</a></li>
+          <li><a href="#" class="hover:text-black">Cookies Policy</a></li>
+          <li><a href="#" class="hover:text-black">Data Processing</a></li>
+          <li><a href="#" class="hover:text-black">Data Policy</a></li>
+        </ul>
+      </div>
+
+      <!-- Newsletter -->
+      <div>
+        <h4 class="font-semibold text-gray-900 mb-4">Newsletter</h4>
+        <div class="flex flex-col gap-3">
+      
+          <div class="relative">
+            <input 
+              type="email" 
+              placeholder="Enter your email"
+              class="w-full border border-gray-300 rounded-full pl-10 pr-4 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-yellow-400 placeholder-gray-500"
+            />
+           
+            <svg 
+              xmlns="http://www.w3.org/2000/svg" 
+              fill="none" 
+              viewBox="0 0 24 24" 
+              stroke-width="1.8" 
+              stroke="currentColor"
+              class="w-5 h-5 text-gray-500 absolute left-3 top-2.5"
+            >
+              <path 
+                stroke-linecap="round" 
+                stroke-linejoin="round" 
+                d="M3 8l9 6 9-6M4 6h16a2 2 0 012 2v8a2 2 0 01-2 2H4a2 2 0 01-2-2V8a2 2 0 012-2z" 
+              />
+            </svg>
+          </div>
+      
+         
+          <button
+            class="bg-yellow-400 text-black font-semibold rounded-full px-6 py-2 text-sm hover:bg-yellow-500 transition">
+            Subscribe
+          </button>
+        </div>
+      </div>
+      
+    </div>
+
+
+    <div class="border-t border-gray-200 mt-10 pt-6 flex flex-col md:flex-row justify-between items-center">
+      <p class="text-sm text-gray-500">© 2024 Travila Inc. All rights reserved.</p>
+      <div class="flex items-center gap-3 mt-4 md:mt-0">
+        <span class="text-sm text-gray-700">Follow us</span>
+        <button
+          class="w-9 h-9 rounded-full bg-gray-900 text-white flex items-center justify-center hover:bg-gray-700 transition">
+          ↑
+        </button>
+      </div>
+    </div>
+  </div>
+    </footer>
+
+    <script src="src/js/index.js"></script>
+    <script src="src/js/components.js"></script>
+  </body>
+</html>

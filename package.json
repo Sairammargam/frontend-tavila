@@ -1,0 +1,24 @@
+{
+  "name": "frontend-travel",
+  "version": "1.0.0",
+  "description": "Travila - Your Gateway to Extraordinary Travel Experiences",
+  "main": "index.html",
+  "scripts": {
+    "dev": "tailwindcss -i ./src/css/input.css -o ./dist/output.css --watch",
+    "build": "tailwindcss -i ./src/css/input.css -o ./dist/output.css --minify",
+    "start": "npm run dev",
+    "serve": "npx http-server -c-1 . -p 3000",
+    "preview": "npx http-server -c-1 . -p 3000"
+  },
+  "keywords": [
+    "travel",
+    "tourism",
+    "booking"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "tailwindcss": "^3.4.1"
+  }
+}
+
